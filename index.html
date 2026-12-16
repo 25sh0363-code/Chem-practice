@@ -100,6 +100,18 @@
 .differenceTable tbody th{font-weight:400;color:var(--green)}
 .differenceTable.cols1 td{text-align:center}
 @media(max-width:600px){.differenceTable{font-size:27px}.differenceTable :is(th,td){padding:12px 8px}}
+.formal{padding:5px 0 8px 14px;border-left:3px solid #6996c8;font:25px/1.28 'Patrick Hand';color:var(--black)}
+.formal strong{display:table;font:700 32px/1.12 Caveat;color:var(--blue);background:linear-gradient(178deg,transparent 58%,var(--hi) 59% 85%,transparent 86%);margin:5px 0 8px}
+.refLine{display:flex;align-items:center;justify-content:space-between;gap:6px;font:600 15px 'DM Sans'}
+.refLine small{color:var(--green);font-size:13px;text-transform:uppercase;letter-spacing:1.4px}
+.bookPage{color:var(--accent);white-space:nowrap;text-decoration:none;padding:4px 0}
+.bookPage:hover{text-decoration:underline}
+.definitionRow{border-top:1px dashed #91a6c7;padding:10px 0 16px}
+.definitionRow .formal{font-size:22px;border:none;padding:0}
+.definitionRow .formal strong{font-size:31px}
+.bookNote{font-size:13px}
+#desk.reading #study{max-width:94vw}
+@media(max-width:400px){#desk.reading #zoom button{min-width:23px;padding:0 2px}#desk.reading #zoom i{display:none}}
 </style></head><body>
 <div id="desk"><div id="paper"><div id="world"></div><svg id="ink"></svg></div>
 <header><div id="logo"><svg width="30" height="32" viewBox="0 0 34 34" fill="none" stroke="#285ad5" stroke-width="3"><path d="M5 8L17 28 29 8H5" stroke-linejoin="round"/><circle cx="5" cy="8" r="3.5" fill="white"/><circle cx="29" cy="8" r="3.5" fill="white"/><circle cx="17" cy="28" r="4" fill="#285ad5"/></svg><b>VALENCE</b></div><button id="chapter" onclick="library()"></button><nav id="modes"></nav><div id="extras"></div></header>
@@ -1469,6 +1481,259 @@ lesson(9,
 "+Para substitution usually dominates if that site is free. In a coupling product, keep the N=N link.");
 
 
+;// Lesson index, printed page in the 2024–25 reprint, term and statement.
+// ! law or rule, * verbatim, others are original formal statements.
+const entries=`0|4|Molarity|The molarity of a solution is the amount of solute in moles per litre of solution. $C=\\dfrac{n_{\\rm solute}}{V_{\\rm solution}}$.
+0|5|Molality|The molality of a solution is the amount of solute in moles per kilogram of solvent.
+1|7|!*Henry’s law|At constant temperature, “the partial pressure of the gas in vapour phase (p) is proportional to the mole fraction of the gas (x) in the solution”<br>$p=K_Hx$
+2|10|!Raoult’s law|At a given temperature, the partial vapour pressure of each volatile component of an ideal liquid solution equals the product of its mole fraction in the liquid and its vapour pressure in the pure state. $p_i=x_i p_i^\\circ$.
+3|1|Solution|A solution is a homogeneous mixture of two or more substances. The component that determines the physical state of the solution is the solvent. The other components are solutes.
+3|5|Solubility|The solubility of a substance is the maximum quantity that can dissolve in a specified quantity of solvent at a specified temperature and pressure.
+3|6|Saturated solution|A solution in equilibrium with undissolved solute at a specified temperature and pressure is saturated with respect to that solute.
+4|3|Mole fraction|The mole fraction of a component is the ratio of its amount in moles to the total amount in moles of all components. $x_i=n_i/\\sum_j n_j$.
+4|2|Mass percentage|Mass percentage is the mass of a component in 100 units of mass of the solution.
+4|3|Volume percentage|Volume percentage is the volume of a component per 100 units of volume of the final solution, measured at the same temperature.
+4|3|Parts per million|Parts per million is the number of parts of a component in one million parts of solution, expressed on the same basis.
+5|13|Ideal solution|An ideal solution obeys Raoult’s law for every component over the entire range of composition at a given temperature.
+5|13|Non-ideal solution|A solution is non-ideal if one or more components deviate from Raoult’s law. Positive and negative deviations correspond to vapour pressures above and below the ideal values, respectively.
+5|14|Azeotrope|An azeotrope is a liquid mixture that boils at a constant temperature at a given pressure and produces vapour of the same composition as the liquid.
+6|15|Colligative properties|Colligative properties are properties of dilute solutions that depend on the number of solute particles relative to the number of solvent particles, irrespective of the chemical identity of the solute.
+6|16|Relative lowering of vapour pressure|The relative lowering of vapour pressure is the decrease in solvent vapour pressure divided by the vapour pressure of the pure solvent at the same temperature. For a binary ideal solution with a non-volatile solute, $(p_1^\\circ-p_1)/p_1^\\circ=x_2$.
+7|17|Elevation of boiling point|At a specified external pressure, the elevation of boiling point is the boiling point of the solution minus that of the pure solvent. $\\Delta T_b=T_b-T_b^\\circ$.
+8|19|Depression of freezing point|The depression of freezing point is the freezing point of the pure solvent minus that of the solution at the same pressure. $\\Delta T_f=T_f^\\circ-T_f$.
+9|21|Osmotic pressure|Osmotic pressure is the minimum excess pressure that must be applied to a solution to prevent the net entry of solvent through a semipermeable membrane separating it from the pure solvent.
+9|21|Osmosis|Osmosis is the net movement of solvent through a semipermeable membrane from a region of higher solvent chemical potential to one of lower solvent chemical potential.
+9|22|Isotonic solutions|Solutions having equal osmotic pressures at the same temperature are isotonic. A solution of greater osmotic pressure is hypertonic relative to one of lower osmotic pressure, which is hypotonic.
+9|23|Reverse osmosis|Reverse osmosis is the net flow of solvent from a solution towards the pure solvent through a semipermeable membrane when the excess pressure on the solution exceeds its osmotic pressure.
+10|24|van ’t Hoff factor|The van ’t Hoff factor, $i$, is the ratio of the observed value of a colligative property to the value calculated for the same solution assuming neither association nor dissociation.
+10|24|Abnormal molar mass|An apparent molar mass obtained from a colligative property that differs from the expected molar mass because the solute associates or dissociates is termed an abnormal molar mass.
+11|32|Galvanic cell|A galvanic or voltaic cell is an electrochemical cell in which a spontaneous redox reaction converts chemical energy into electrical energy.
+11|33|Anode and cathode|The anode is the electrode at which oxidation occurs. The cathode is the electrode at which reduction occurs.
+11|33|Salt bridge|A salt bridge is an ionic connection between two half-cells that completes the internal circuit and maintains electrical neutrality while limiting direct mixing.
+12|33|Electromotive force|The electromotive force of a cell is the potential difference between its electrodes when no current flows through the cell.
+12|33|Electrode potential|The potential difference established between an electrode and the electrolyte in contact with it is its electrode potential. Individual electrode potentials are reported relative to a reference electrode.
+12|34|Standard electrode potential|The standard electrode potential is the electrode potential measured relative to the standard hydrogen electrode with all participating substances in their standard states at the stated temperature.
+13|38|!Nernst equation|At temperature $T$, the reversible cell potential is related to the standard cell potential and the reaction quotient by $E=E^\\circ-\\dfrac{RT}{nF}\\ln Q$, where $n$ is the number of electrons transferred per balanced reaction.
+14|37|Reaction quotient|The reaction quotient is the product of the activities of products divided by the corresponding product for reactants, with each activity raised to its stoichiometric coefficient in the balanced reaction.
+15|39|Equilibrium constant|The equilibrium constant is the value of the reaction quotient at equilibrium at a specified temperature. For a reversible electrochemical cell at equilibrium, $E=0$ and $\\Delta_rG=0$.
+15|40|Gibbs energy and cell potential|For a reversible cell at constant temperature and pressure, $\\Delta_rG=-nFE$. The maximum non-expansion work delivered per mole of reaction is $-\\Delta_rG$.
+16|41|!Ohm’s law|At constant temperature and fixed physical conditions, the current through an ohmic conductor is directly proportional to the potential difference across it. $V=IR$.
+16|41|Resistance and conductance|Resistance is the potential difference per unit current, $R=V/I$. Conductance is its reciprocal, $G=1/R$, measured in siemens.
+16|41|Resistivity and conductivity|Resistivity is the resistance of a specimen of unit length and unit cross-sectional area. Conductivity is its reciprocal, $\\kappa=1/\\rho=l/(RA)$.
+16|44|Cell constant|The cell constant is the ratio of the separation of the electrodes to their effective cross-sectional area. $G^*=l/A=\\kappa R$.
+17|47|Molar conductivity|Molar conductivity is the conductance of the volume of solution containing one mole of electrolyte placed between parallel electrodes of unit separation and sufficient area to contain that volume.
+17|47|Limiting molar conductivity|The limiting molar conductivity is the value approached by molar conductivity as the concentration of the electrolyte tends to zero.
+18|49|!Kohlrausch’s law of independent migration of ions|At infinite dilution, each ion makes a definite contribution to the molar conductivity of an electrolyte, independent of the nature of its counter-ion. The limiting molar conductivity is the sum of these contributions, each multiplied by its stoichiometric number.
+19|50|Degree of dissociation|The degree of dissociation, $\\alpha$, is the fraction of the original number of formula units of an electrolyte that dissociate into ions.
+20|51|!Faraday’s first law of electrolysis|The mass of a given substance deposited or liberated at an electrode during electrolysis is directly proportional to the total electric charge passed through the electrolyte. $m=ZQ=ZIt$ for constant current.
+20|51|!Faraday’s second law of electrolysis|When the same quantity of electricity passes through different electrolytes, the masses of substances deposited or liberated at the electrodes are proportional to their respective chemical equivalent masses. $m_1/m_2=(M_1/z_1)/(M_2/z_2)$.
+20|52|Faraday constant|The Faraday constant is the magnitude of electric charge carried by one mole of electrons. $F=N_Ae\\approx 96485\\,\\mathrm{C\\,mol^{-1}}$.
+21|51|Electrolysis|Electrolysis is the process in which electrical energy supplied by an external source drives a non-spontaneous chemical reaction in an electrolytic cell.
+21|53|Overpotential|Overpotential is the difference between the electrode potential required to sustain a particular current and the equilibrium potential of that electrode.
+22|54|Primary cell|A primary cell is a galvanic cell whose discharge reaction cannot be practically reversed by passing an external current.
+23|55|Secondary cell|A secondary cell is a cell in which the discharge reaction can be reversed by passing an electric current in the opposite direction, restoring the active materials.
+24|56|Fuel cell|A fuel cell is a galvanic cell in which a continuously supplied fuel and oxidant react electrochemically to produce electrical energy.
+25|57|Corrosion|Corrosion is the gradual deterioration of a metal by chemical or electrochemical reaction with its surroundings.
+26|62|Rate of reaction|The rate of a chemical reaction is the change in concentration of a reactant or product per unit time, with the appropriate sign and stoichiometric coefficient taken into account.
+26|63|Average rate|The average rate of disappearance of A over a finite time interval is the decrease in its concentration divided by that time interval, $-\\Delta[A]/\\Delta t$.
+26|64|Instantaneous rate|The instantaneous rate is the limiting value of the average rate as the time interval approaches zero.
+27|65|Stoichiometric rate|For $aA+bB\\rightarrow cC+dD$ at constant volume, the rate is the rate of disappearance or formation of any species divided by its stoichiometric coefficient. $r=-\\frac1a\\frac{d[A]}{dt}=\\frac1c\\frac{d[C]}{dt}$.
+28|67|!Rate law|The rate law is the experimentally determined equation relating the reaction rate to the concentrations of the reacting species, each raised to its experimentally determined power, at a given temperature.
+28|68|Order of reaction|The order of a reaction is the sum of the powers of the concentration terms in its experimentally determined rate law.
+28|67|Rate constant|The rate constant is the proportionality constant in the rate law at a given temperature. Its numerical value equals the rate when each concentration appearing in the rate law is unity in the chosen units.
+29|67|Initial rate|The initial rate is the instantaneous rate at the start of a reaction, before appreciable consumption of the reactants has taken place.
+30|69|Molecularity|The molecularity of an elementary reaction is the number of reacting entities that participate in a single elementary event.
+30|69|Elementary and complex reactions|An elementary reaction occurs in a single step. A complex reaction proceeds through a sequence of elementary steps called its mechanism.
+30|70|Rate-determining step|The elementary step that controls the overall rate of a multistep reaction under the specified conditions is the rate-determining step.
+31|71|Zero-order reaction|A zero-order reaction is a reaction whose rate is independent of reactant concentration over the range considered. $r=k$.
+32|73|First-order reaction|A reaction that follows $r=k[A]$ is first order in A and first order overall. Its rate is directly proportional to the concentration of A.
+33|76|Half-life|The half-life of a reactant is the time required for its concentration to fall to one-half of its initial value.
+34|74|Partial pressure|The partial pressure of a component of an ideal gas mixture is the pressure that the component would exert if it alone occupied the entire volume of the mixture at the same temperature.
+35|78|Pseudo-first-order reaction|A reaction of higher order that follows first-order kinetics because the concentrations of the other reactants remain effectively constant is called a pseudo-first-order reaction.
+36|78|!Arrhenius equation|The dependence of the rate constant on absolute temperature is expressed by $k=Ae^{-E_a/(RT)}$, where $A$ is the pre-exponential factor and $E_a$ is the activation energy.
+37|81|Two-temperature Arrhenius relation|For constant activation energy and pre-exponential factor over the temperature interval, $\\ln(k_2/k_1)=\\dfrac{E_a}{R}\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)$.
+38|83|Collision frequency|Collision frequency is the number of collisions occurring in unit volume of a reaction mixture per unit time.
+38|83|Effective collision|An effective collision is a collision in which the reacting species possess sufficient energy and the proper relative orientation to form products.
+39|79|Activation energy|Activation energy is the energy barrier that the reactants must overcome to reach the activated state along a specified reaction pathway.
+39|82|Catalyst|A catalyst is a substance that increases the rate of a chemical reaction by providing an alternative reaction pathway and is regenerated in the overall process.`
+const remainingTerms=`40|89|Transition element|A transition element is an element whose atom has a partially filled d subshell or which forms at least one cation with a partially filled d subshell.
+40|90|d-block elements|Elements in which the differentiating electron enters the d subshell of the penultimate shell constitute the d block of the periodic table.
+41|94|Enthalpy of atomisation|The enthalpy of atomisation of an element is the enthalpy change when one mole of isolated gaseous atoms is formed from the element in its standard state.
+41|104|Interstitial compound|An interstitial compound is formed when small atoms such as hydrogen, carbon or nitrogen occupy interstices in the crystal lattice of a metal.
+41|104|Alloy|An alloy is a metallic material composed of two or more elements, at least one of which is a metal.
+42|96|Oxidation state|The oxidation state of an atom is the formal charge assigned to it when the electrons of each heteronuclear bond are assigned to the more electronegative atom.
+42|95|Ionisation enthalpy|The first ionisation enthalpy is the enthalpy required to remove the most loosely bound electron from each atom in one mole of isolated gaseous atoms in their ground states.
+43|98|Standard reduction potential|The standard reduction potential is the electrode potential for a reduction half-reaction under standard-state conditions, referred to the standard hydrogen electrode.
+44|102|Paramagnetism|Paramagnetism is the property by which a substance containing unpaired electrons is attracted into a magnetic field.
+44|102|Diamagnetism|Diamagnetism is the property by which a substance is weakly repelled by a magnetic field. An atom or ion with all electrons paired is diamagnetic.
+45|106|Manganate and permanganate|Manganate(VI) is the green oxyanion $\\ce{MnO4^2-}$ containing manganese in oxidation state +6. Permanganate(VII) is the purple oxyanion $\\ce{MnO4^-}$ containing manganese in oxidation state +7.
+46|105|Chromate and dichromate|Chromate, $\\ce{CrO4^2-}$, and dichromate, $\\ce{Cr2O7^2-}$, are interconvertible oxyanions of chromium(VI). Their equilibrium composition depends on pH.
+47|107|Oxidising agent|An oxidising agent is a species which accepts electrons from another species and is itself reduced.
+48|106|Reduction half-reaction|A reduction half-reaction represents the gain of electrons by a species and is balanced with respect to both atoms and electric charge.
+49|109|Lanthanoid contraction|The gradual decrease in the radii of successive trivalent lanthanoid ions with increasing atomic number from La³⁺ to Lu³⁺ is known as lanthanoid contraction.
+49|111|Mischmetall|Mischmetall is an alloy containing about 95% lanthanoid metals and about 5% iron, with traces of other elements.
+50|111|Actinoids|The fourteen elements immediately following actinium, from thorium to lawrencium, constitute the actinoid series in the NCERT classification.
+50|112|Actinoid contraction|The gradual decrease in the radii of actinoid ions of the same charge with increasing atomic number is called actinoid contraction.
+51|121|Coordination entity|A coordination entity consists of a central atom or ion bonded to a definite number of ions or molecules called ligands.
+51|121|Ligand|A ligand is an ion or molecule that donates one or more electron pairs through its donor atoms to a central atom or ion to form coordinate bonds.
+51|121|Coordination number|The coordination number of a central atom is the number of ligand donor atoms directly bonded to it through sigma bonds.
+51|122|Coordination sphere|The central atom or ion together with the ligands directly attached to it constitutes the coordination sphere, enclosed in square brackets in the formula.
+51|119|Werner’s coordination theory|A metal exhibits primary valencies corresponding to its oxidation state and secondary valencies corresponding to its coordination number. Secondary valencies have definite spatial directions.
+52|120|Double salt|A double salt is an addition compound that dissociates into its constituent simple ions on dissolution in water.
+52|121|Counter-ion|A counter-ion is an ion outside the coordination sphere that balances the net charge of a coordination entity.
+53|121|Denticity|Denticity is the number of donor atoms of a single ligand attached simultaneously to the same central atom or ion.
+53|121|Chelation|Chelation is the binding of a multidentate ligand to the same central atom through two or more donor atoms, forming one or more rings.
+53|121|Ambidentate ligand|An ambidentate ligand possesses two alternative donor atoms and coordinates through either one at a time.
+54|122|Homoleptic and heteroleptic complexes|A homoleptic complex contains only one type of ligand bonded to the metal. A heteroleptic complex contains more than one type.
+55|125|Isomerism|Isomerism is the phenomenon in which compounds with the same molecular formula possess different arrangements of their atoms.
+55|127|Linkage isomerism|Linkage isomerism arises when an ambidentate ligand coordinates to the metal through different donor atoms in different isomers.
+55|127|Coordination isomerism|Coordination isomerism results from the interchange of ligands between the complex cation and complex anion of the same compound.
+55|128|Ionisation isomerism|Ionisation isomerism arises when a coordinated ligand and a counter-ion exchange positions, producing different ions in solution.
+55|128|Solvate isomerism|Solvate isomers differ in whether solvent molecules occur inside the coordination sphere or outside it in the crystal lattice. When the solvent is water, this is hydrate isomerism.
+56|125|Geometrical isomerism|Geometrical isomerism arises from different relative positions of ligands around a central atom without a change in connectivity.
+57|126|Optical isomerism|Optical isomerism occurs when two molecular arrangements are mirror images that cannot be superimposed on one another.
+58|128|Valence bond theory of complexes|In valence bond theory the central metal provides vacant orbitals of suitable orientation and energy to accept ligand electron pairs and form coordinate bonds.
+59|131|Crystal field splitting|The separation of initially degenerate d orbitals of a metal ion into sets of different energies under the influence of ligands is called crystal field splitting.
+59|132|Spectrochemical series|The spectrochemical series is an arrangement of ligands in increasing order of the crystal field splitting they produce for a given metal ion and geometry.
+60|132|Pairing energy|Pairing energy, $P$, is the energy required to pair two electrons in the same orbital rather than occupy separate orbitals.
+60|132|High-spin and low-spin complexes|When an alternative filling is possible, a high-spin complex has the larger number of unpaired electrons and a low-spin complex the smaller number for the same d-electron count and geometry.
+61|136|Metal carbonyl|A metal carbonyl is a coordination compound containing carbon monoxide bonded to a metal through carbon.
+61|136|Synergic bonding|In metal carbonyls, sigma donation from CO to the metal and pi back-donation from the metal to vacant antibonding orbitals of CO reinforce one another. This is synergic bonding.
+62|281|Carbohydrates|Carbohydrates are optically active polyhydroxy aldehydes or ketones, or compounds that yield such substances on hydrolysis.
+62|282|Monosaccharide|A monosaccharide is a carbohydrate that cannot be hydrolysed into simpler carbohydrate units.
+62|282|Oligosaccharides and polysaccharides|Oligosaccharides yield two to ten monosaccharide units on hydrolysis. Polysaccharides yield a large number of monosaccharide units.
+63|283|Aldoses and ketoses|Monosaccharides whose open-chain forms contain an aldehyde group are aldoses. Those whose open-chain forms contain a ketone group are ketoses.
+64|286|Anomers|Anomers are cyclic stereoisomers of a sugar that differ in configuration only at the anomeric carbon, the former carbonyl carbon of the open-chain sugar.
+65|287|Glycosidic linkage|An O-glycosidic linkage is an oxygen bridge joining the anomeric carbon of one sugar unit to a carbon atom of another unit.
+65|287|Reducing sugars|Sugars that reduce Tollens’ reagent or Fehling’s solution are called reducing sugars. Sugars that fail to reduce these reagents are non-reducing sugars.
+66|288|Starch|Starch is the principal storage polysaccharide of plants. It is composed of the glucose polymers amylose and amylopectin.
+66|289|Cellulose|Cellulose is an unbranched structural polysaccharide consisting of β-D-glucose units joined by β(1→4) glycosidic linkages.
+66|289|Glycogen|Glycogen is a highly branched polymer of α-D-glucose that serves as a reserve carbohydrate in animals.
+67|290|α-Amino acid|An α-amino acid is a carboxylic acid in which an amino group is attached to the carbon atom adjacent to the carboxyl group.
+67|292|Zwitterion|A zwitterion is an electrically neutral species bearing both a positive and a negative formal charge on different atoms of the same molecule.
+67|291|Essential amino acids|Essential amino acids are those that the human body cannot synthesise in sufficient amounts and must obtain from the diet.
+68|292|Peptide linkage|A peptide linkage is the amide bond, –CO–NH–, formed between the carboxyl group of one amino acid and the amino group of another with elimination of water.
+68|293|Primary and secondary structure|The primary structure of a protein is the sequence of amino acid residues in its polypeptide chains. Secondary structure describes local folding of the backbone, as in an α-helix or β-pleated sheet.
+68|294|Tertiary and quaternary structure|Tertiary structure is the overall three-dimensional folding of a polypeptide chain. Quaternary structure describes the arrangement of multiple polypeptide subunits in a protein.
+69|295|Denaturation|Denaturation is the loss of the native conformation and biological activity of a protein under physical or chemical stress without cleavage of the peptide bonds of its primary structure.
+69|301|*Enzymes|“Enzymes are biocatalysts which speed up the reactions in biosystems.”
+70|295|Vitamins|Vitamins are organic nutrients required in small amounts for normal growth and maintenance of health that must be supplied in the diet when synthesis by the body is insufficient.
+71|297|Nucleic acids|Nucleic acids are polynucleotides in which successive nucleotides are joined by phosphodiester bonds.
+71|298|Nucleoside|A nucleoside consists of a nitrogenous base joined to a pentose sugar by a glycosidic bond.
+71|298|Nucleotide|A nucleotide is a phosphate ester of a nucleoside and contains a nitrogenous base, a pentose sugar and one or more phosphate groups.
+72|300|Hormone|A hormone is a chemical messenger secreted in small quantities by endocrine cells that regulates the activity of target cells possessing specific receptors.
+73|160|Haloalkanes and haloarenes|A haloalkane contains a halogen attached to an $sp^3$ carbon of an alkyl group. In a haloarene the halogen is directly attached to an $sp^2$ carbon of an aromatic ring.
+73|160|Allylic and benzylic halides|In an allylic halide the halogen is bonded to a saturated carbon adjacent to a carbon–carbon double bond. In a benzylic halide that carbon is adjacent to an aromatic ring.
+73|161|Vinylic halide|A vinylic halide has a halogen atom directly bonded to a carbon atom of a carbon–carbon double bond.
+74|163|Carbon–halogen bond polarity|The carbon–halogen bond in a haloalkane is a polar covalent bond in which carbon bears a partial positive charge and the more electronegative halogen bears a partial negative charge.
+75|165|Finkelstein reaction|The replacement of chlorine or bromine in an alkyl halide by iodine through treatment with sodium iodide in dry acetone is the Finkelstein reaction.
+75|166|Swarts reaction|The replacement of chlorine or bromine in an alkyl halide by fluorine using a metallic fluoride is known as the Swarts reaction.
+76|175|Chirality|Chirality is the property of an object or molecule that prevents it from being superimposed on its mirror image.
+76|177|*Enantiomers|“The stereoisomers related to each other as non-superimposable mirror images are called enantiomers”
+76|175|Optical activity|Optical activity is the ability of a substance to rotate the plane of polarisation of plane-polarised light.
+76|177|Racemic mixture|An equimolar mixture of two enantiomers is a racemic mixture. It is optically inactive because the rotations produced by its components cancel.
+76|179|Racemisation|Racemisation is the conversion of an optically active compound into a racemic mixture.
+77|171|Bimolecular nucleophilic substitution|An $S_N2$ reaction is a concerted substitution in which nucleophilic attack and departure of the leaving group take place simultaneously. Its rate is proportional to both substrate and nucleophile concentrations.
+77|172|Inversion of configuration|Inversion is the reversal of the spatial arrangement of bonds at a stereogenic centre during a reaction. Retention is preservation of that arrangement.
+78|173|Unimolecular nucleophilic substitution|An $S_N1$ reaction is a stepwise substitution in which the rate-determining ionisation of the substrate produces a carbocation. Its rate is proportional to substrate concentration alone.
+79|180|!Saytzeff’s rule|When dehydrohalogenation of an alkyl halide can form more than one alkene, the more highly substituted alkene is generally the major product under ordinary conditions with a small base.
+79|180|β-Elimination|A β-elimination removes groups from adjacent carbon atoms and forms a double bond between them. Loss of hydrogen halide in this way is dehydrohalogenation.
+80|170|Ambident nucleophile|An ambident nucleophile has two alternative nucleophilic centres through either of which it can form a bond with an electrophile.
+81|182|Nucleophilic substitution|A nucleophilic substitution is a reaction in which a nucleophile replaces a leaving group at an electrophilic centre.
+82|185|Electrophilic aromatic substitution|A reaction in which an electrophile replaces an atom or group, usually hydrogen, on an aromatic ring with restoration of aromaticity is an electrophilic aromatic substitution.
+83|187|Polyhalogen compound|An organic compound containing two or more halogen atoms in a molecule is a polyhalogen compound.
+84|194|Alcohols and phenols|Alcohols contain a hydroxyl group attached to a saturated carbon atom. In phenols the hydroxyl group is directly attached to an aromatic ring.
+84|199|!Markovnikov’s rule|When an unsymmetrical reagent HX adds to an unsymmetrical alkene by the usual ionic pathway, hydrogen attaches to the double-bonded carbon already bearing more hydrogen atoms.
+85|200|Hydroboration–oxidation|Hydroboration–oxidation is the addition of a boron hydride across a carbon–carbon multiple bond followed by oxidation of the carbon–boron bond to a carbon–oxygen bond.
+86|209|Dehydration of alcohols|Dehydration is the elimination of water from an alcohol to form an alkene or the elimination of water between two alcohol molecules to form an ether.
+87|195|Classification of alcohols|An alcohol is primary, secondary or tertiary according as the saturated carbon bearing the hydroxyl group is attached to one, two or three other carbon atoms, respectively. Methanol is conventionally grouped with primary alcohols.
+88|205|Acid strength|The strength of an acid in a given solvent is its tendency to donate a proton to that solvent. A larger $K_a$ or a smaller $pK_a$ indicates a stronger acid.
+89|212|Kolbe’s reaction|The carboxylation of sodium phenoxide with carbon dioxide under pressure followed by acidification to yield predominantly salicylic acid is known as Kolbe’s reaction.
+90|211|Phenol substitution|In electrophilic aromatic substitution of phenol, the hydroxyl group activates the aromatic ring and directs the incoming electrophile predominantly to the ortho and para positions.
+91|195|Ethers|Ethers are organic compounds in which a divalent oxygen atom is bonded to two alkyl or aryl groups, which may be identical or different.
+91|215|Williamson ether synthesis|Williamson synthesis is the preparation of an ether by nucleophilic substitution of an alkyl halide with an alkoxide or phenoxide ion.
+92|228|Aldehydes and ketones|Aldehydes contain a carbonyl carbon bonded to at least one hydrogen atom. In ketones the carbonyl carbon is bonded to two carbon atoms.
+93|236|Nucleophilic addition|Nucleophilic addition to a carbonyl group involves formation of a bond between a nucleophile and the carbonyl carbon with transfer of the pi electron pair to oxygen.
+94|238|Condensation with ammonia derivatives|A carbonyl condensation with a primary amino reagent is an addition followed by elimination of water to give a product containing a carbon–nitrogen double bond.
+95|238|Clemmensen reduction|Clemmensen reduction is the conversion of the carbonyl group of an aldehyde or ketone into a methylene group using zinc amalgam and concentrated hydrochloric acid.
+95|239|Wolff–Kishner reduction|Wolff–Kishner reduction converts the carbonyl group of an aldehyde or ketone into a methylene group by hydrazone formation followed by heating with a strong base.
+96|241|Aldol condensation|An aldehyde or ketone containing at least one α-hydrogen undergoes addition in the presence of dilute base to form a β-hydroxy carbonyl compound, which on dehydration gives an α,β-unsaturated carbonyl compound.
+96|242|Cannizzaro reaction|An aldehyde lacking an α-hydrogen undergoes simultaneous oxidation and reduction in concentrated alkali to give a carboxylate salt and an alcohol.
+97|240|Iodoform reaction|The iodoform reaction is the formation of a yellow precipitate of triiodomethane when a methyl ketone or a compound oxidisable to one reacts with iodine in alkali. Ethanal and ethanol also respond.
+98|244|Carboxylic acids|Carboxylic acids are organic compounds containing the carboxyl group, –COOH, in which a carbonyl and a hydroxyl group are attached to the same carbon atom.
+99|252|Esterification|Esterification is the reaction of a carboxylic acid with an alcohol to form an ester and water, usually in the presence of an acid catalyst.
+99|253|Decarboxylation|Decarboxylation is the removal of a carboxyl group from an organic compound as carbon dioxide.
+100|259|Amines|Amines are derivatives of ammonia in which one, two or all three hydrogen atoms are replaced by alkyl or aryl groups.
+100|260|Primary, secondary and tertiary amines|Amines are classified as primary, secondary or tertiary according to whether one, two or three carbon groups are directly bonded to the nitrogen atom.
+101|268|Basicity of amines|The basicity of an amine is its tendency to accept a proton through the lone pair on nitrogen. In water a larger $K_b$ and smaller $pK_b$ indicate a stronger base.
+102|264|Hofmann bromamide degradation|The conversion of a primary amide into a primary amine containing one carbon atom fewer by treatment with bromine in aqueous alkali is known as Hofmann bromamide degradation.
+103|271|Carbylamine reaction|The conversion of a primary aliphatic or aromatic amine into an isocyanide by heating with chloroform and alcoholic potassium hydroxide is called the carbylamine reaction.
+104|273|Protection of an amino group|Protection is the temporary conversion of a reactive functional group into a less reactive derivative, followed by regeneration of the original group after the desired reaction.
+105|274|Diazotisation|Diazotisation is the conversion of a primary aromatic amine into a diazonium salt by treatment with nitrous acid in the presence of a mineral acid at 273–278 K.
+106|276|Azo coupling|Azo coupling is an electrophilic aromatic substitution in which an aromatic diazonium ion reacts with an activated aromatic compound to give an azo compound containing the –N=N– linkage.`
+const moreTerms=`4|3|Mass by volume percentage|Mass by volume percentage is the number of grams of solute present in 100 mL of solution.
+7|17|Ebullioscopic constant|The ebullioscopic constant of a solvent is the elevation of boiling point per unit molality of a dilute solution of a non-volatile, non-associating, non-dissociating solute.
+8|19|Cryoscopic constant|The cryoscopic constant of a solvent is the depression of freezing point per unit molality of a dilute solution of a non-associating, non-dissociating solute.
+9|20|Semipermeable membrane|A membrane that permits passage of solvent molecules but prevents passage of the solute under consideration is a semipermeable membrane.
+10|24|Association and dissociation|Association is the combination of solute particles into larger species. Dissociation is the splitting of a solute species into two or more particles.
+12|34|Standard hydrogen electrode|The standard hydrogen electrode consists of platinised platinum in contact with hydrogen gas at standard pressure and a solution of unit hydrogen-ion activity. Its standard electrode potential is assigned the value zero.
+20|51|Electrochemical equivalent|The electrochemical equivalent of a substance is the mass deposited or liberated by passage of one coulomb of charge at unit current efficiency.
+26|62|Chemical kinetics|Chemical kinetics is the branch of chemistry concerned with reaction rates, the factors affecting them and the mechanisms by which reactions occur.
+38|83|Steric factor|The steric factor is the fraction of energetically suitable collisions in which the reactants have the orientation required for reaction.
+39|79|Activated complex|An activated complex is the unstable arrangement of atoms at the energy maximum along an elementary reaction path.
+51|122|Coordination polyhedron|The geometrical arrangement of the ligand donor atoms directly bonded to the central atom defines the coordination polyhedron.
+53|121|Unidentate and polydentate ligands|A unidentate ligand attaches through a single donor atom. A polydentate ligand can attach to the same metal through two or more donor atoms.
+53|121|Chelate effect|The enhanced stability of a complex formed with a chelating ligand relative to a comparable complex of unidentate ligands is the chelate effect.
+55|125|Structural and stereoisomerism|Structural isomers differ in connectivity. Stereoisomers have the same connectivity but differ in the spatial arrangement of their atoms.
+56|125|Cis and trans isomers|In a square-planar or octahedral complex with a specified pair of ligands, the pair occupies adjacent positions in the cis form and opposite positions in the trans form.
+76|177|Diastereomers|Diastereomers are stereoisomers that are not mirror images of one another.
+77|169|Nucleophile|A nucleophile is an electron-pair donor that forms a covalent bond with an electron-deficient centre.
+82|181|Wurtz reaction|The coupling of alkyl halides by sodium in dry ether to form a higher alkane is called the Wurtz reaction.
+82|186|Fittig and Wurtz–Fittig reactions|Coupling two aryl halides with sodium in dry ether is the Fittig reaction. Coupling an aryl halide with an alkyl halide under these conditions is the Wurtz–Fittig reaction.
+89|213|Reimer–Tiemann reaction|The formylation of phenol with chloroform and aqueous alkali followed by acidification to give mainly 2-hydroxybenzaldehyde is the Reimer–Tiemann reaction.
+92|232|Rosenmund reduction|Rosenmund reduction is the catalytic hydrogenation of an acyl chloride to an aldehyde using palladium supported on barium sulphate.
+92|232|Stephen reaction|The reduction of a nitrile with stannous chloride and hydrochloric acid to an iminium salt followed by hydrolysis to an aldehyde is the Stephen reaction.
+96|241|Cross aldol condensation|An aldol condensation involving two different aldehydes or ketones, at least one of which has an α-hydrogen, is a cross aldol condensation.
+99|253|Hell–Volhard–Zelinsky reaction|The substitution of an α-hydrogen of a carboxylic acid by chlorine or bromine in the presence of red phosphorus followed by hydrolysis is the Hell–Volhard–Zelinsky reaction.
+102|264|Gabriel phthalimide synthesis|The preparation of a primary aliphatic amine by alkylating potassium phthalimide and subsequently cleaving the N-alkylphthalimide is called Gabriel phthalimide synthesis.
+105|275|Sandmeyer reaction|The replacement of an aromatic diazonium group by chlorine, bromine or cyanide using the corresponding copper(I) salt is the Sandmeyer reaction.
+68|292|Polypeptide|A polypeptide is a chain of many amino acid residues joined through peptide linkages.
+71|298|Phosphodiester linkage|A 3′,5′-phosphodiester linkage joins the 3′ oxygen of one pentose to the 5′ oxygen of the next through a phosphate group.`
+const definitions=[entries,remainingTerms,moreTerms].join('\n').split('\n').map((s,index)=>{
+ let [id,p,label,body]=s.split('|'),l=lessons[+id],law=label.startsWith('!'),exact=label.includes('*'),term=label.replace(/^[!*]+/,'')
+ let vol=l.c<6?'I':'II',pdfPage=+p+(vol==='I'?27:-144)
+ let url='https://ncertsolutionhub.in/wp-content/uploads/2025/02/Class-12-chemistry-'+vol+'-text-book.pdf#page='+pdfPage
+ return {id:+id,index,term,body,p:+p,law,exact,url,vol,c:l.c}
+})
+function reference(d){
+ return '<a class="bookPage" href="'+d.url+'" target="_blank" rel="noopener noreferrer" title="NCERT Chemistry '+d.vol+', 2024–25 reprint · online PDF mirror">NCERT p. '+d.p+' ↗</a>'
+}
+function definitionLine(d){
+ return '@<div class="formal"><div class="refLine"><small>'+(d.exact?'NCERT excerpt':d.law?'Law / relation':'Formal statement')+'</small>'+reference(d)+'</div><strong>'+d.term+'</strong><div>'+d.body+'</div></div>'
+}
+function withTerms(l){
+ const terms=definitions.filter(d=>d.id===l.id),steps=l.steps.slice()
+ const lead=terms.filter((d,j)=>!j||d.law)
+ let rest=terms.filter(d=>!lead.includes(d))
+ if([1,5,6,18,33,53,62,65,70,80].includes(l.id))steps.shift()
+ if(l.id===2)steps.splice(4,1)
+ const format=d=>definitionLine(d)
+ return {...l,steps:[...lead.map(format),...steps,...rest.map(format)]}
+}
+function definitionsPanel(n=current()){
+ let set=definitions.filter(d=>d.c===n)
+ panel('Laws & definitions','<div class="row"><select id="termsChapter" aria-label="Chapter" onchange="definitionsPanel(+this.value)">'+chapters.slice(1,11).map((v,i)=>'<option value="'+(i+1)+'" '+(i+1===n?'selected':'')+'>'+pad(i+1)+' · '+v+'</option>').join('')+'</select></div><input type="search" id="termSearch" placeholder="Find a law or definition…" oninput="filterTerms(this.value)"><p class="bookNote">Quotation marks identify textbook excerpts. Other statements use exam-style wording. Page links open the 2024–25 reprint online via a PDF mirror.</p><div id="termsList">'+set.sort((a,b)=>Number(b.law)-Number(a.law)||a.term.localeCompare(b.term)).map(d=>'<section class="definitionRow">'+stepHTML(definitionLine(d))+B('book-open','Open lesson','jump('+d.id+')',false,'Open lesson')+'</section>').join('')+'</div><p id="noTerm" hidden>No matches in this chapter.</p>')
+}
+function filterTerms(s){
+ let any=false
+ const clean=t=>t.toLowerCase().replace(/[^a-z0-9α-ω]/g,'')
+ for(let row of document.querySelectorAll('.definitionRow')){
+ row.hidden=!clean(row.textContent).includes(clean(s));any=any||!row.hidden
+ }
+ $('#noTerm').hidden=any
+}
+
+
 ;// Original reaction pathways. Each arrow shows a conversion, not a full stoichiometric equation.
 reaction(6, "Finkelstein exchange", "Bromoethane", "Iodoethane", "NaI", "Dry acetone", "Iodide displaces bromide by backside attack. Insoluble NaBr separates, driving exchange.", "Choose primary halides. Aryl halides resist this substitution.", "Named");
 reaction(6, "Swarts exchange", "Chloroethane", "Fluoroethane", "AgF", "Heat", "Fluoride replaces chlorine as silver chloride separates.", "Use a metal fluoride for an alkyl fluoride.", "Named");
@@ -2155,7 +2420,7 @@ function controls(){
  $('#zoom').innerHTML=B('arrow-left','Previous view','previous()')+B('home','Opening view','home()')+'<i></i>'+B('minus','Zoom out','zoom(.8)')+'<button id="pct" onclick="zoom(1/cam.z)">100%</button>'+B('plus','Zoom in','zoom(1.25)')+B('maximize','Fit chapter','fit()')
  study.hidden=false;desk.classList.toggle('reading',!teaching&&c<=10)
  if(teaching||c===13)studyBar()
- else if(c<=10)study.innerHTML=B('sigma','Formula sheet','changeSheet(11)',false,'Formulas')+B('flask-conical','Reaction notes','changeSheet(12)',false,'Reactions')
+ else if(c<=10)study.innerHTML=B('book-open','Laws and definitions','definitionsPanel()',false,'Laws & definitions')+B('sigma','Formula sheet','changeSheet(11)',false,'Formulas')+B('flask-conical','Reaction notes','changeSheet(12)',false,'Reactions')
  else if(c===14)study.innerHTML=questionNav()
  else if(sheet())study.innerHTML=sheetNav()+(c===12&&subject>=6&&subject<=9?btn(hide||filter||'Recall & filter','rxMenu()'):'')
  paint()
@@ -2176,7 +2441,7 @@ function list(){
  if(c===14)return questionRows()
  if(c===12)return reactionRows()
  if(c===11)return formulaRows()
- return lessons.filter(l=>l.c===c)
+ return lessons.filter(l=>l.c===c).map(withTerms)
 }
 function stepHTML(s){
  let cls={'!':'bad','+':'good','~':'note','=':'result','@':'diagram'}[s[0]]
@@ -2245,7 +2510,7 @@ function loadChapter(n,restore=true,noBack=false,sub=current()){
 function goLesson(n,t){loadChapter(n,false);let words=String(t).toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>2);let scores=items.map(l=>words.reduce((a,w)=>a+(l.title.toLowerCase().includes(w)?5:l.steps.join(' ').toLowerCase().includes(w)?1:0),0));focusAt(scores.indexOf(Math.max(...scores)))}
 function jump(id){let l=lessons[id];loadChapter(l.c,false);focusAt(items.findIndex(x=>x.id===id))}
 function library(){
- panel('Notebook','<h4>'+chapters[current()]+'</h4>'+row(ico('circle-help')+' Important Questions','changeSheet(14,current(),false)')+row(ico('sigma')+' Formula sheet','changeSheet(11)')+row(ico('flask-conical')+' Reaction notes','changeSheet(12)')+'<h4>Class XII · Chemistry</h4>'+chapters.slice(1,11).map((x,i)=>row(pad(i+1)+'　'+x,'loadChapter('+(i+1)+')',lessons.filter(l=>l.c===i+1).length+' topics')).join('')+'<h4>On this canvas</h4>'+items.map((l,i)=>row(math(l.title),'closePanel();exploreHere('+i+')')).join(''))
+ panel('Notebook','<h4>'+chapters[current()]+'</h4>'+row(ico('book-open')+' Laws & definitions','definitionsPanel()')+row(ico('circle-help')+' Important Questions','changeSheet(14,current(),false)')+row(ico('sigma')+' Formula sheet','changeSheet(11)')+row(ico('flask-conical')+' Reaction notes','changeSheet(12)')+'<h4>Class XII · Chemistry</h4>'+chapters.slice(1,11).map((x,i)=>row(pad(i+1)+'　'+x,'loadChapter('+(i+1)+')',lessons.filter(l=>l.c===i+1).length+' topics')).join('')+'<h4>On this canvas</h4>'+items.map((l,i)=>row(math(l.title),'closePanel();exploreHere('+i+')')).join(''))
 }
 function exploreHere(i){if(c===13)return focusAt(0);pause();teaching=false;render();focusAt(i)}
 function explore(){if(sheet())return loadChapter(subject);if(c===13)return loadChapter(nums[ni].c);pause();teaching=false;render();remember()}
@@ -2324,7 +2589,7 @@ function searchNotes(s=''){panel('Find in VALENCE','<input id="query" placeholde
 function results(q){
  const normalize=t=>String(t).toLowerCase().replace(/[^a-z0-9α-ω]/g,'')
  let has=t=>normalize(t).includes(normalize(q))
- $('#matches').innerHTML=lessons.filter(l=>has(l.title)||has(l.steps.join(' ').replace(/<svg.*?<\/svg>/g,''))).sort((a,b)=>+has(b.title)-+has(a.title)).map(l=>row(math(l.title),'jump('+l.id+')',pad(l.c))).join('')+reactions.map((r,i)=>has(Object.values(r).join(' '))?row(r.name,'toRx('+i+')',r.from+' → '+r.to):'').join('')+nums.map((n,i)=>has(n.type)?row(n.type,'goNum('+i+')',n.source):'').join('')||'No matching notes'
+ $('#matches').innerHTML=(q?definitions.filter(d=>has(d.term)).map(d=>row(d.term,'definitionsPanel('+d.c+');filterTerms(definitions['+d.index+'].term);document.getElementById(\'termSearch\').value=definitions['+d.index+'].term',pad(d.c)+' · Definition')).join(''):'')+lessons.filter(l=>has(l.title)||has(l.steps.join(' ').replace(/<svg.*?<\/svg>/g,''))).sort((a,b)=>+has(b.title)-+has(a.title)).map(l=>row(math(l.title),'jump('+l.id+')',pad(l.c))).join('')+reactions.map((r,i)=>has(Object.values(r).join(' '))?row(r.name,'toRx('+i+')',r.from+' → '+r.to):'').join('')+nums.map((n,i)=>has(n.type)?row(n.type,'goNum('+i+')',n.source):'').join('')||'No matching notes'
 }
 function marks(){
  let id=c===14?null:items[nearest()]?.id
@@ -2351,7 +2616,7 @@ const points=new Map(),dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]),pos=([x,y])=>
 let drag=null,pinch=null
 function near(a,p){return a.p.some(b=>dist(p,b)<16/cam.z)||(['type','sticky-note'].includes(a.t)&&Math.abs(p[0]-a.p[0][0]-90)<120&&Math.abs(p[1]-a.p[0][1]-25)<50)}
 paper.onpointerdown=e=>{
- if(e.target.closest('button,input,select,textarea'))return
+ if(e.target.closest('button,input,select,textarea,a'))return
  cancelAnimationFrame(frame);let a=[e.clientX,e.clientY],p=pos(a);points.set(e.pointerId,a);paper.setPointerCapture(e.pointerId)
  if(points.size>1){drag=null;draw();pinch=[...points.values()];return}
  let t=e.button===1?'hand':tool
